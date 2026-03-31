@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  
+  --color-navy-950: #020817;
+  --color-navy-900: #0a192f;
+  --color-navy-800: #112240;
+  --color-navy-700: #1d2d50;
+  --color-gold-500: #c5a02e;
+  --color-gold-400: #e5c158;
+  --color-gold-600: #8e6d1a;
+  --color-gold-300: #f2dab1;
+}
+
+body {
+  @apply bg-white text-navy-900 font-sans;
+}
+
+h1, h2, h3, h4 {
+  @apply font-serif;
+}
+
+.bg-navy { @apply bg-navy-900; }
+.text-navy { @apply text-navy-900; }
+.bg-gold { @apply bg-gold-500; }
+.text-gold { @apply text-gold-500; }
+.border-gold { @apply border-gold-500; }
